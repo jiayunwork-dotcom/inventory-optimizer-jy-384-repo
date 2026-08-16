@@ -1,0 +1,7 @@
+sku,annual_demand,unit_cost,lead_time_days
+WIDGET-A,12000,25.5,7
+WIDGET-B,3000,40.0,5
+WIDGET-C,800,15.0,10
+GASKET-X,15000,2.5,3
+BOLT-Y,50000,0.8,2
+PANEL-Z,400,120.0,14
